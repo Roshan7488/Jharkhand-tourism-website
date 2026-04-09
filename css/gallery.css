@@ -1,0 +1,101 @@
+.gallery-tabs{
+  display:flex;
+  gap:4px;
+  margin-bottom:48px;
+  flex-wrap:wrap;
+}
+
+.gtab {
+    font-family: 'Inconsolata', monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    background: transparent;
+    border: 1px solid rgba(14, 26, 16, .15);
+    cursor: pointer;
+    transition: all .3s;
+    color: rgba(14, 26, 16, .5);
+}
+
+.gtab:hover{
+  background:#0e1a10;
+  color:#f5ede0;
+  border-color:#0e1a10;
+  transform: scale(1.15);
+}
+
+.gtab.active{
+  background:#0e1a10;
+  color:#f5ede0;
+  border-color:#0e1a10;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-auto-rows:200px;
+  gap:18px;
+}
+
+.gallery-card{
+  position:relative;
+  overflow:hidden;
+  padding: 0 30px; 
+}
+
+.gallery-card.large{
+  padding: 25px 0; 
+  grid-row:span 2;
+}
+
+.gallery-img{
+  object-fit:cover;
+  transition:transform .4s;
+  height:100%;
+  width:100%;
+}
+
+.gallery-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(10,19,12,0);
+  transition:background .4s;
+}
+
+
+.gallery-card:hover::before{
+  background:rgba(10,19,12,0.45);
+  transition:background 0.5s;
+  
+}
+
+
+.gallery-label{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:16px;
+  font-family:'Inconsolata', monospace;
+  font-size:15px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:#f5ede0;
+
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .4s, transform .4s;
+}
+.gallery-card:hover .gallery-label{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.gallery-card:hover .gallery-img{
+  transform:scale(1.05);
+}
+
+
+

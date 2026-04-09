@@ -1,0 +1,116 @@
+#tips{
+  background:#c8ddc8;
+}
+.tips-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:5px;
+}
+
+.tip-card {
+    padding: 44px 32px;
+    background: #fdfcf8;
+    border-top: 4px solid transparent;
+    transition: border-color .4s, transform 0.3s, background .3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    animation:slideUp 0.4s forwards;
+
+}
+.tip-card:hover {
+    border-color: #d4943a;
+    transform: translateY(-4px);
+    background: #f5ede0;
+}
+
+.tip-icon {
+    font-size: 45px;
+    display: block;
+    margin-bottom: 22px;
+    filter: drop-shadow(0 4px 8px rgba(212, 148, 58, .25));
+}
+
+
+.tip-num {
+    font-family: 'Inconsolata', monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #d4943a;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+
+
+.tip-title {
+    font-family: 'Yeseva One', serif;
+    font-size: 30px;
+    color: #0e1a10;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.tip-text {
+    font-size: 18px;
+    color: rgba(14, 26, 16, .6);
+    line-height: 2;
+    font-weight:300;
+}
+
+.tips-more {
+    margin-top: 40px;
+    border-top: 1px solid rgba(14, 26, 16, .1);
+}
+
+.tip-acc {
+    border-bottom: 1px solid rgba(14, 26, 16, .1);
+}
+
+.tip-acc-btn {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.tip-acc-q {
+    font-size: 22px;
+    font-weight: 500;
+    color: #0e1a10;
+}
+
+.tip-acc-icon {
+    font-family: 'Inconsolata', monospace;
+    font-size: 24px;
+    color: #d4943a;
+    transition: transform .3s;
+    line-height: 1;
+}
+
+.tip-acc-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .6s ease,opacity .3s ease;
+    font-size:20px;
+    color:rgba(14,26,16,.6);
+    padding-bottom:10px;
+    font-weight:300;
+    opacity:0;
+}
+
+.tip-acc.opened .tip-acc-body
+{
+  max-height:150px;
+  opacity:1;
+}
+
+.tip-acc.opened.tip-acc-icon{
+  transform:rotate(45deg);
+}
+
+

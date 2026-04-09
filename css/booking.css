@@ -1,0 +1,209 @@
+#booking {
+    background: linear-gradient(160deg, #0e1a10 0%, #1e2e20 50%, #141f16 100%);
+    color: #f5ede0;
+    position: relative;
+    overflow: hidden;
+}
+
+.booking-info .sec-sub{
+    color:#336533;
+    font-size:15px;
+}
+.booking-wrap{
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:80px;
+  align-items:start;
+  animation:slideUp 0.4s forwards;
+}
+
+@media (max-width:1024px){
+  .booking-wrap{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+}
+
+.book-feat-list{
+  margin-top:40px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.book-feat{
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-start;
+  gap:16px;
+  padding:18px 20px;
+  background:rgba(30,46,32,.4);
+  border-left:3px solid #e8b050;
+}
+
+.book-feat-icon {
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.book-feat-t {
+    font-size: 25px;
+    font-weight: 600;
+    color: #f5ede0;
+    margin-bottom: 2px;
+    margin-top:0px;
+}
+
+/*booking form*/
+.booking-form {
+    background: rgba(255, 255, 255, .04);
+    border: 1px solid rgba(106, 170, 106, .12);
+    padding: 48px 44px;
+    margin-top:70px;
+    animation:slideUp 0.4s forwards;
+}
+
+@media (max-width: 1024px) {
+    .booking-form {
+        padding: 32px 24px;
+    }
+}
+
+.form-title {
+    font-family: 'Yeseva One', serif;
+    font-size: 37px;
+    color: #f5ede0;
+    margin-bottom: 8px;
+}
+
+.form-sub {
+    font-size: 16px;
+    color: rgba(245, 237, 224, .45);
+    margin-bottom: 36px;
+    font-weight: 300;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+
+
+@media (max-width: 1024px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+
+.form-group label {
+    display: block;
+    font-family: 'Inconsolata', monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #6aaa6a;
+    margin-bottom: 8px;
+}
+
+.form-group label::after{
+  content:'*';
+  color:red;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    background: rgba(14, 26, 16, .5);
+    border: 1px solid rgba(106, 170, 106, .15);
+    color: #f5ede0;
+    font-family: 'Jost', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 20px 20px;
+    outline: none;
+    transition: border-color .3s;
+    cursor:text;
+}
+
+.form-group textarea{
+    padding-bottom:50px;
+}
+
+.form-group select{
+    cursor:pointer;
+}
+
+.form-group select option {
+    background:#1a1a1a;
+}
+
+.form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.form-check label {
+    font-size: 18px;
+    color: rgba(245, 237, 224, .5);
+    line-height: 1.6;
+}
+
+.form-check label a {
+    color: #e8b050;
+}
+
+.form-submit {
+    width: 100%;
+    font-family: 'Inconsolata', monospace;
+    font-size: 14px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #0e1a10;
+    background: #e8b050;
+    border: none;
+    padding: 18px;
+    cursor: pointer;
+    transition: background .3s, transform .2s;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: #e8b050;
+}
+
+
+.form-submit:hover {
+    background: #f5c842;
+    transform: translateY(-1px);
+}
+
+.form-success {
+   
+    text-align: center;
+    padding: 48px 24px;
+}
+
+.form-success .tick {
+    font-size: 54px;
+    margin-bottom: 20px;
+}
+
+.form-success h3 {
+    font-family: 'Yeseva One', serif;
+    font-size: 40px;
+    color: #e8b050;
+    margin-bottom: 12px;
+}
+
+.form-success p {
+    font-size: 18px;
+    color: rgba(245, 237, 224, .6);
+}

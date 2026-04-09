@@ -1,0 +1,129 @@
+#places {
+  background-color: #E8F5E9;
+}
+
+
+.more-link {
+  font-family: 'Inconsolata', monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4943a;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 2px;
+  transition: opacity .3s;
+  white-space: nowrap;
+}
+
+
+
+.pc-content{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  right:20px;
+  z-index:2;
+}
+
+.pc-content > *{
+  opacity:0;
+  transform:translateY(20px);
+}
+
+.pc-bg{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  transition:transform .5s ease;
+}
+
+.place-card:hover .pc-bg{
+  transform:scale(1.15);
+}
+
+.place-card{
+  position: relative;
+  height: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.place-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+
+.pc-tag{
+  bottom:100px;
+  left:20px;
+  font-family:'Inconsolata', monospace;
+  font-size:8px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:#e8b050;
+  background:rgba(212,148,58,.12);
+  border:1px solid rgba(212,148,58,.3);
+  padding:4px 10px;
+  opacity:1;
+}
+
+.pc-name{
+  bottom:70px;
+  left:20px;
+  font-family:'Yeseva One', serif;
+  font-size:clamp(20px,2.2vw,26px);
+  color:#f5ede0;
+  opacity:1;
+}
+
+.pc-dist{
+  bottom:45px;
+  left:20px;
+  font-family:'Inconsolata', monospace;
+  font-size:10px;
+  letter-spacing:2px;
+  color:rgb(170,212,186);
+  text-transform:uppercase;
+  opacity:1;
+}
+
+.pc-desc{
+  bottom:15px;
+  left:20px;
+  right:20px;
+  font-size:13px;
+  color:rgba(245, 237, 224, 0.9);
+  line-height:1.7;
+  opacity:0;
+}
+
+.place-card:hover .pc-tag{
+  animation:slideUp .4s forwards;
+}
+
+.place-card:hover .pc-name{
+  animation:slideUp .4s forwards;
+  animation-delay:.1s;
+}
+
+.place-card:hover .pc-dist{
+  animation:slideUp .4s forwards;
+  animation-delay:.2s;
+}
+
+.place-card:hover .pc-desc{
+  animation:slideUp .4s forwards;
+  animation-delay:.3s;
+}
+
+
+

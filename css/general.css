@@ -1,0 +1,100 @@
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: 'Jost', sans-serif;
+  margin:0px;
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+.sec{
+  padding: 110px 64px;
+}
+
+
+.sec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 64px;
+  flex-wrap: wrap;
+  gap: 20px;
+  animation:slideUp 0.6s forwards;
+}
+
+.sec-label {
+  font-family: 'Inconsolata', monospace;
+  font-size: 15px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #d4943a;
+  margin-bottom: 14px;
+}
+
+.sec-title {
+  font-family: 'Yeseva One', serif;
+  font-size: clamp(40px, 5vw, 70px);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.sec-title em {
+  font-style: italic;
+  color: #3d6b40;
+}
+
+.sec-content{
+  display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+}
+
+.sec-sub {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(14,26,16,.6);
+  max-width: 500px;
+  font-family: 'Inter', sans-serif;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+@keyframes slideUp{
+  from{
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+

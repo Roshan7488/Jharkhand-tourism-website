@@ -1,0 +1,176 @@
+#packages {
+  background-color: #1e2e20;
+}
+
+#packages .sec-title em {
+  color: #e8b050;
+
+}
+
+.package-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 64px;
+    flex-wrap: wrap;
+    gap: 20px;
+    animation:slideUp 0.75s forwards;
+}
+
+.package-header .sec-sub{
+  color:#1f922f
+}
+
+
+
+.pkg-card {
+  background: rgba(39, 72, 44, 0.6);
+  border: 1px solid rgba(61, 107, 64, 0.25);
+  padding: 36px 30px 30px;
+  position: relative;
+  transition: border-color .3s, transform .3s;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.pkg-card:hover {
+  border-color: #e8b050;
+  transform: translateY(-5px);
+}
+
+.pkg-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.packages-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  animation:slideUp .75s forwards;
+}
+
+@media(max-width:1024px) {
+  .packages-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.pkg-days {
+  font-family: 'Inconsolata', monospace;
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #e8b050;
+  margin-bottom: 16px;
+}
+
+.pkg-name {
+  font-family: 'Yeseva One', serif;
+  font-size: 35px;
+  color: #f5ede0;
+  margin-bottom: 8px;
+  line-height: 1.15;
+}
+
+.pkg-tagline {
+  font-size: 18px;
+  color: rgba(245, 237, 224, .55);
+  font-weight: 300;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+
+.pkg-includes {
+  list-style: none;
+  margin-bottom: 28px;
+  display: block;
+  list-style-type: disc;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  padding-inline-start: 40px;
+  unicode-bidi: isolate;
+  font-family: 'Inter', sans-serif;
+}
+
+.pkg-includes li {
+  font-size: 17px;
+  color: rgba(245, 237, 224, .7);
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(61, 107, 64, .2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.pkg-includes li::before {
+    content: '◆';
+    color: #e8b050;
+    font-size: 6px;
+    flex-shrink: 0;
+}
+
+
+
+.pkg-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+}
+
+.pkg-price {
+    font-family: 'Yeseva One', serif;
+}
+
+.pkg-price-from {
+    font-family: 'Inconsolata', monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(245, 237, 224, .4);
+    display: block;
+    margin-bottom: 2px;
+}
+
+.pkg-price-amt {
+    font-size: 32px;
+    color: #e8b050;
+}
+
+.pkg-price-per {
+    font-size: 12px;
+    color: rgba(245, 237, 224, .4);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+}
+
+.pkg-btn {
+    font-family: 'Inconsolata', monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color:#0e1a10;
+    background: #e8b050;
+    padding: 12px 22px;
+    border: none;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.pkg-pop {
+    position: absolute;
+    top: -1px;
+    right: 24px;
+    background: #e8b050;
+    color: #0e1a10;
+    font-family: 'Inconsolata', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+}

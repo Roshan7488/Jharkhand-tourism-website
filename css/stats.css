@@ -1,0 +1,35 @@
+#stats-bar {
+  background: #d4943a;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 28px 64px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-div {
+  width: 1px;
+  height: 44px;
+  background: rgba(14, 26, 16, .15);
+}
+
+.stat-n {
+  font-family: 'Yeseva One', serif;
+  font-size: 40px;
+  color: #0e1a10;
+  display: block;
+  line-height: 1;
+}
+
+.stat-l {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(14, 26, 16, .65);
+}

@@ -1,0 +1,107 @@
+#home-page{
+  background-image:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), 
+  url("../images/background-image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width:100%;
+  min-height:100vh;
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  padding: 150px 64px 110px;
+  max-width: 760px;
+  
+}
+
+.home-first-para {
+  font-family: 'Inconsolata', monospace;
+  font-size: 10px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #6aaa6a;
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeUp 1s .3s both;
+}
+
+@media(max-width:600px) {
+  .home-h1 {
+    font-size: clamp(54px, 18vw, 80px);
+  }
+}
+
+.home-h1 {
+  font-family: 'Yeseva One', serif;
+  font-size: clamp(70px, 11vw, 140px);
+  line-height: .88;
+  color: #f5ede0;
+  margin-bottom: 14px;
+  opacity: 0;
+  animation: fadeUp 1s .5s both;
+}
+
+.home-h1 span {
+  color: #E8B050
+}
+
+.home-second-para {
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(245, 237, 224, .7);
+  line-height: 1.8;
+  max-width: 460px;
+  margin-bottom: 48px;
+  opacity: 0;
+  animation: fadeUp 1s .7s both;
+  font-family: 'Inter', sans-serif;
+}
+
+.home-btn{
+  display:flex;
+  flex-direction:rows;
+  gap:16px;
+  flex-wrap:wrap;
+  animation:fadeUp 1s .9s both;
+}
+
+.btn-gold {
+    font-family: 'Inconsolata', monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #0e1a10;
+    background: #E8B050;
+    padding: 16px 38px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background .3s, transform .2s;
+}
+
+.btn-gold:hover{
+  background:#f5c842;
+  color:black;
+  transform:translateY(-3px);
+   text-decoration:none; 
+}
+
+.btn-outline{
+  font-family:'Inconsolata',monospace;
+  font-size:13px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#f5ede0;
+  border:1px solid rgba(245,237,224,.3);
+  padding:16px 38px;
+  text-decoration:none;
+  display:inline-block;
+  transition: border-color .3s, color .3s;
+}
+
+.btn-outline:hover{
+  border-color:#E8B050;
+  color:#E8B050;
+   text-decoration:none; 
+}
